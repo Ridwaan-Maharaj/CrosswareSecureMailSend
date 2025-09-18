@@ -3,25 +3,27 @@
     "Default": {
       "FromEmail": "no-reply@crossware365.com",
       "FromName": "Crossware365 Mail",
+      "CompanyLogo": "https://store-images.s-microsoft.com/image/apps.11860.e9549548-849d-4906-b84e-3c9b6ff4d419.29e8fb54-f51e-4009-a8bb-0dba52a28357.e3bfc8a1-a1de-447b-a9e8-21e18043f17f",
+      "CompanyWebsite": "https://crossware365.com",
       "Templates": {
         "Welcome": {
           "Subject": "Welcome to Crossware365!",
-          "Body": "<h1>Welcome to Crossware365!</h1><p>Thank you for joining our platform. We're excited to have you on board!</p>",
+          "Body": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px; } .header { text-align: center; margin-bottom: 30px; } .logo { max-width: 250px; height: auto; } .content { background: #f9f9f9; padding: 30px; border-radius: 10px; margin: 20px 0; } .footer { text-align: center; margin-top: 30px; color: #666; font-size: 14px; }</style></head><body><div class=\"header\"><a href=\"https://crossware365.com\" target=\"_blank\"><img src=\"https://store-images.s-microsoft.com/image/apps.11860.e9549548-849d-4906-b84e-3c9b6ff4d419.29e8fb54-f51e-4009-a8bb-0dba52a28357.e3bfc8a1-a1de-447b-a9e8-21e18043f17f\"  class=\"logo\"></a></div><div class=\"content\"><h1 style=\"text-align: center; color: #2563eb;\">Welcome to Crossware365!</h1><p>Thank you for joining our platform. We're excited to have you on board!</p><p>At Crossware365, we provide cutting-edge solutions to help your business thrive in the digital age.</p></div><div class=\"footer\"><p>© 2025 Crossware365. All rights reserved.<br><a href=\"https://crossware365.com\" style=\"color: #2563eb; text-decoration: none;\">www.crossware365.com</a></p></div></body></html>",
           "DefaultRecipientGroup": "Clients"
         },
         "Notification": {
           "Subject": "Important Notification",
-          "Body": "<h1>Important Update</h1><p>This is an important notification from Crossware365.</p>",
+          "Body": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px; } .header { text-align: center; margin-bottom: 30px; } .logo { max-width: 250px; height: auto; } .content { background: #f9f9f9; padding: 30px; border-radius: 10px; margin: 20px 0; } .footer { text-align: center; margin-top: 30px; color: #666; font-size: 14px; }</style></head><body><div class=\"header\"><a href=\"https://crossware365.com\" target=\"_blank\"><img src=\"https://store-images.s-microsoft.com/image/apps.11860.e9549548-849d-4906-b84e-3c9b6ff4d419.29e8fb54-f51e-4009-a8bb-0dba52a28357.e3bfc8a1-a1de-447b-a9e8-21e18043f17f\"  class=\"logo\"></a></div><div class=\"content\"><h1 style=\"text-align: center; color: #2563eb;\">Important Notification</h1><p>This is an important notification from Crossware365.</p><p>Please review the information carefully and take appropriate action if necessary.</p></div><div class=\"footer\"><p>© 2025 Crossware365. All rights reserved.<br><a href=\"https://crossware365.com\" style=\"color: #2563eb; text-decoration: none;\">www.crossware365.com</a></p></div></body></html>",
           "DefaultRecipientGroup": "Developers"
         },
         "Announcement": {
           "Subject": "Company Announcement",
-          "Body": "<h1>Company Announcement</h1><p>We have important news to share with the team.</p>",
+          "Body": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px; } .header { text-align: center; margin-bottom: 30px; } .logo { max-width: 250px; height: auto; } .content { background: #f9f9f9; padding: 30px; border-radius: 10px; margin: 20px 0; } .footer { text-align: center; margin-top: 30px; color: #666; font-size: 14px; }</style></head><body><div class=\"header\"><a href=\"https://crossware365.com\" target=\"_blank\"><img src=\"https://store-images.s-microsoft.com/image/apps.11860.e9549548-849d-4906-b84e-3c9b6ff4d419.29e8fb54-f51e-4009-a8bb-0dba52a28357.e3bfc8a1-a1de-447b-a9e8-21e18043f17f\"  class=\"logo\"></a></div><div class=\"content\"><h1 style=\"text-align: center; color: #2563eb;\">Company Announcement</h1><p>We have important news to share with the team.</p><p>Stay tuned for more updates and exciting developments from Crossware365.</p></div><div class=\"footer\"><p>© 2025 Crossware365. All rights reserved.<br><a href=\"https://crossware365.com\" style=\"color: #2563eb; text-decoration: none;\">www.crossware365.com</a></p></div></body></html>",
           "DefaultRecipientGroup": "All"
         },
         "Custom": {
           "Subject": "Custom Email",
-          "Body": "<h1>Custom Email</h1><p>This is a custom email template.</p>",
+          "Body": "<!DOCTYPE html><html><head><meta charset=\"utf-8\"><style>body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; max-width: 600px; margin: 0 auto; padding: 20px; } .header { text-align: center; margin-bottom: 30px; } .logo { max-width: 250px; height: auto; } .content { background: #f9f9f9; padding: 30px; border-radius: 10px; margin: 20px 0; } .footer { text-align: center; margin-top: 30px; color: #666; font-size: 14px; }</style></head><body><div class=\"header\"><a href=\"https://crossware365.com\" target=\"_blank\"><img src=\"https://store-images.s-microsoft.com/image/apps.11860.e9549548-849d-4906-b84e-3c9b6ff4d419.29e8fb54-f51e-4009-a8bb-0dba52a28357.e3bfc8a1-a1de-447b-a9e8-21e18043f17f\" class=\"logo\"></a></div><div class=\"content\"><h1 style=\"text-align: center; color: #2563eb;\">Custom Email</h1><p>This is a custom email template from Crossware365.</p><p>You can customize this content as needed for your specific message.</p></div><div class=\"footer\"><p>© 2025 Crossware365. All rights reserved.<br><a href=\"https://crossware365.com\" style=\"color: #2563eb; text-decoration: none;\">www.crossware365.com</a></p></div></body></html>",
           "DefaultRecipient": "Support"
         }
       }
