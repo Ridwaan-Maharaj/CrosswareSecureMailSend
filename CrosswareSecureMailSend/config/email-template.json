@@ -1,0 +1,30 @@
+{
+  "EmailTemplates": {
+    "Default": {
+      "FromEmail": "no-reply@crossware365.com",
+      "FromName": "Crossware365 Mail",
+      "Templates": {
+        "Welcome": {
+          "Subject": "Welcome to Crossware365!",
+          "Body": "<h1>Welcome to Crossware365!</h1><p>Thank you for joining our platform. We're excited to have you on board!</p>",
+          "DefaultRecipientGroup": "Clients"
+        },
+        "Notification": {
+          "Subject": "Important Notification",
+          "Body": "<h1>Important Update</h1><p>This is an important notification from Crossware365.</p>",
+          "DefaultRecipientGroup": "Developers"
+        },
+        "Announcement": {
+          "Subject": "Company Announcement",
+          "Body": "<h1>Company Announcement</h1><p>We have important news to share with the team.</p>",
+          "DefaultRecipientGroup": "All"
+        },
+        "Custom": {
+          "Subject": "Custom Email",
+          "Body": "<h1>Custom Email</h1><p>This is a custom email template.</p>",
+          "DefaultRecipient": "Support"
+        }
+      }
+    }
+  }
+}

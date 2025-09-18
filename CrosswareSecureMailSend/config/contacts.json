@@ -1,0 +1,31 @@
+{
+  "Contacts": {
+    "DefaultToEmail": "ridone.maharaj@gmail.com,ridwaan@programmer.net",
+    "RecipientGroups": {
+      "Developers": [
+        "dev1@crossware365.com",
+        "dev2@crossware365.com",
+        "dev3@crossware365.com"
+      ],
+      "Managers": [
+        "manager1@crossware365.com",
+        "manager2@crossware365.com"
+      ],
+      "Clients": [
+        "ridone.maharaj@gmail.com"
+        //"client2@crossware365.com"
+      ],
+      "All": [
+        "dev1@crossware365.com",
+        "dev2@crossware365.com",
+        "manager1@crossware365.com",
+        "client1@crossware365.com"
+      ]
+    },
+    "IndividualRecipients": {
+      "Support": "support@crossware365.com",
+      "Sales": "sales@crossware365.com",
+      "Info": "info@crossware365.com"
+    }
+  }
+}
